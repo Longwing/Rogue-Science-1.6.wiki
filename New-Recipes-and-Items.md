@@ -7,7 +7,7 @@ Coal to ink sac - This simple recipe makes it easy to get more ink for Thaumcraf
 
 
 The Crystal Wing - This item will allow you to instantly return to your starting point or bed. While a bit unstable for inter-dimensional travel (it doesn't always work right), it's a great way to get back to your home base in a pinch.
-![](https://www.dropbox.com/s/z172plf6y7uznex/Crystal%20Wing.png?dl=0)￼
+![](https://dl-web.dropbox.com/get/projects%20-%20minecraft/Rogue%20Science%20Documentation/Crystal%20Wing.png?_subject_uid=3594099&w=AACqNvMeYEXsQj_Q0ybwA7Ew1rYe0w7Nli0itlR4CXil_w)￼
 
 Special Arrows - A number of new Arrows have been added to the game, these can be fired from a normal bow.
 <iframe width="854" height="510" src="//www.youtube.com/embed/Dw5OS3IPDjA" frameborder="0" allowfullscreen></iframe>
