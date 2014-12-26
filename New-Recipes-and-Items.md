@@ -10,8 +10,10 @@ The Crystal Wing - This item will allow you to instantly return to your starting
 ![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/CrystalWing.png)￼
 
 Special Arrows - A number of new Arrows have been added to the game, these can be fired from a normal bow.  
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/Dw5OS3IPDjA/0.jpg)](http://www.youtube.com/watch?v=Dw5OS3IPDjA)
+[![](http://img.youtube.com/vi/Dw5OS3IPDjA/0.jpg)](http://www.youtube.com/watch?v=Dw5OS3IPDjA)
 
-Finder's Compass - The normal compass has been replaced with the far more useful Finder's compass. Hold a compass in your hand and right click without a block selected. This will cycle you through the compass's modes. This is in the game expressly to ELIMINATE branch mining. Head down to the bottom of the world, set the compass to "Shiny Stones" and watch for a blue needle as you explore. While it won't hand you diamonds for free, you can now zero in on diamond deposits without having to clear whole chunks just to find them.
+Finder's Compass - The normal compass has been replaced with the far more useful Finder's compass. Hold a compass in your hand and right click without a block selected. This will cycle you through the compass's modes. This is in the game expressly to ELIMINATE branch mining. Head down to the bottom of the world, set the compass to "Shiny Stones" and watch for a blue needle as you explore. While it won't hand you diamonds for free, you can now zero in on diamond deposits without having to clear whole chunks just to find them.  
+[![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/Compass.png)](https://www.youtube.com/watch?v=GRZM38jpI1k)
 
-Better Enchanting - Tired of randomly burning levels at the enchanting table, only to see another useless "Bane of Anthropods IV"? Well, there's a better enchanting table available, if you've got the resources to make it. This new table lets you set your enchantments to whatever you'd like, as long as you've got the levels to fuel it.
+Better Enchanting - Tired of randomly burning levels at the enchanting table, only to see another useless "Bane of Anthropods IV"? Well, there's a better enchanting table available, if you've got the resources to make it. This new table lets you set your enchantments to whatever you'd like, as long as you've got the levels to fuel it.  
+[![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/AdvancedEnchanting.png)]
