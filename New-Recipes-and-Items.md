@@ -5,7 +5,6 @@ Rotten Flesh to leather - Rotten flesh can now be converted to leather in a furn
 
 Coal to ink sac - This simple recipe makes it easy to get more ink for Thaumcraft and Mystcraft. One Coal becomes one ink sac when placed on a crafting table. Ink sacs can then be used to make Ink Vials. This is a lot easier than hunting for squid, and real ink is made from carbon all the time anyways.
 
-
 The Crystal Wing - This item will allow you to instantly return to your starting point or bed. While a bit unstable for inter-dimensional travel (it doesn't always work right), it's a great way to get back to your home base in a pinch.  
 ![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/CrystalWing.png)￼
 
@@ -16,4 +15,4 @@ Finder's Compass - The normal compass has been replaced with the far more useful
 [![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/Compass.png)](https://www.youtube.com/watch?v=GRZM38jpI1k)
 
 Better Enchanting - Tired of randomly burning levels at the enchanting table, only to see another useless "Bane of Anthropods IV"? Well, there's a better enchanting table available, if you've got the resources to make it. This new table lets you set your enchantments to whatever you'd like, as long as you've got the levels to fuel it.  
-[![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/AdvancedEnchanting.png)]
+![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/AdvancedEnchanting.png)
