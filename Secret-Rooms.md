@@ -1,0 +1,2 @@
+Ready to have a little fun with your base? Secret rooms mod allows you to hide doors, windows, and redstone.
+Nothing from Secret Rooms exists in the world by default, this mod is strictly so that people can add a little mystery to their bases.
