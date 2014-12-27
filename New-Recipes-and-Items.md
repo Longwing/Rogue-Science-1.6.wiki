@@ -30,5 +30,5 @@ Backpacks are a convenient way to expand your inventory for long journeys. A bas
 
 ###Knapsacks
 Knapsacks are provided by the Tinker's Construct mod. They provide a permanent extra inventory. Unlike Backpacks, which use common ingredients, Knapsacks require Tinker's Construct materials, created using a smelter and molds.  
-Specifically, the recipe calls for two Tough Iron Rods. For reference, see the Tinker's Construct section.
+Specifically, the recipe calls for two Tough Iron Rods. For reference, see the Tinker's Construct section.  
 ![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/Knapsack.png)
