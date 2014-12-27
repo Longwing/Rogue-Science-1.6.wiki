@@ -1,4 +1,4 @@
-Thaumcraft adds an entire new magic system to Minecraft. The number of different things you can DO in Thaumcraft is far too numerous to list here. Fortunately, Thaumcraft has an entire system in place to aid your discovery of it's secrets.
+Thaumcraft adds an entire new magic system to Minecraft. The number of different things you can DO in Thaumcraft are far too numerous to list here. Fortunately, Thaumcraft has an entire system in place to aid your discovery of it's secrets.
 
 To get started in Thaumcraft, you need two things: A bookshelf and a wand.
 
