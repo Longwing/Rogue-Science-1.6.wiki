@@ -27,14 +27,19 @@ Once you have a link panel, you can make a linking book. Use the following recip
 These books are UNLINKED. To link one, place it in your hotbar and rightclick. The book will now be permanently bound to where you're standing. You can use this book to return to this spot. The book won't work while you're in the same dimension, but it WILL bring you back from another Dimension or Age. You should bring multiple LINKED linking boos with you when you walk the ages (Don't leave them unlinked!)
 
 ###Book Binder
-Once you have some linked linking books, make another linking panel and place it in the Book Binder.  
+Make a few linking books, and link them to your current location. Then make a few extra Linking Panels. It's now time to build some Descriptive Books using the Book Binder.  
 ![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/myst-bookbinder.gif)
 
-###Writing Desk
-![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/Myst-Writing-Desk.jpeg)
+Place the bookbinder, then use it to open it's interface. Place some leather in the left slot and a linking panel in the main area. Then take your new Descriptive Book from the right slot.  
+![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/Myst-BookBinder2.png)
 
-Writing Desk
-Ink Mixer
-Book Binder
+Like the Ink Mixer, there's a LOT more that a bookbinder can do, but we're only getting started with Mystcraft, so let's stick to the basics.
 
-You'll also want leather, and a LOT of paper. These will allow you to get started.
+### Descriptive Books
+So now you have a Descriptive book, and a LINKED (really, this is pretty important) Linking Book. You need somewhere to place your Descriptive Book. If you use the Descriptive Book right from your hotbar, it will fall to the floor where you're standing. Descriptive Books and Linking Books are fragile, so let's build a stand to store them.  
+
+![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/myst-book-stand.png)
+
+Place your new Descriptive Book on the stand. You're finally ready to travel. The Descriptive Books you make using this guide will lead to completely random Ages. Anything and everything you can imagine could be waiting on the other side of that book. Take at least two LINKED linking books with you when you go. An extra stand wouldn't be a bad idea either. These Ages can be very dangerous, so tread carefully.
+
+#Advanced Mystcraft
