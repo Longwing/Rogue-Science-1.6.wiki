@@ -45,7 +45,7 @@ Place your new Descriptive Book on the stand. You're finally ready to travel. Th
 #Advanced Mystcraft
 I've only touched on the very beginning of exploring Ages in Mystcraft. It's possible to write your own ages with attributes customized according to your own personal preferences. It's also possible to write linking books that work within a single dimension, or even create linking portals that allow for easy travel. The possibilities are enormous. Here are a few resources to get you started:
 
-[The Mystcraft Wiki](http://binarymage.com/wiki/doku.php?id=start)
-[Feed the Beast WiKi's Mystcraft Tutorials](http://ftbwiki.org/Tutorial:Getting_Started_(Mystcraft))
-[How To: A Mystcraft Tutorial (Youtube)](https://www.youtube.com/watch?v=0qWacgEsQEQ)
-[DireWolf20's Mod Spotlight for Mystcraft (Youtube)](https://www.youtube.com/watch?v=Y8BLonCAeV8)
+[The Mystcraft Wiki](http://binarymage.com/wiki/doku.php?id=start)  
+[Feed the Beast WiKi's Mystcraft Tutorials](http://ftbwiki.org/Tutorial:Getting_Started_(Mystcraft))  
+[How To: A Mystcraft Tutorial (Youtube)](https://www.youtube.com/watch?v=0qWacgEsQEQ)  
+[DireWolf20's Mod Spotlight for Mystcraft (Youtube)](https://www.youtube.com/watch?v=Y8BLonCAeV8)  
