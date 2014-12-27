@@ -14,7 +14,7 @@ Since Ink Sacs can be hard to find, you can convert coal to ink sacs. Just place
 Once you have paper, leather, and Ink, you'll want to build an Ink Mixer  
 ![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/myst-ink-mixer.gif)
 
-To use it, place ink bottles in the upper left, and paper in the lower left. You can then take linking panels from the lower right:  
+Place the mixer in the world. You can then use it to make Linking Panels. To use it, place ink bottles in the upper left, and paper in the lower left. You can then take linking panels from the lower right:  
 ![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/Myst-Ink-Mixer-Use.png)  
 Each time you remove a linking panel, you use up a bottle of ink. The mixer will return the empty bottles to you. You need the linking panels to create linking books and Age books.
 
@@ -24,7 +24,7 @@ The Mixer has a number of other advanced functions, but those are well beyond th
 Once you have a link panel, you can make a linking book. Use the following recipe:  
 ![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/myst-linking-book.png)
 
-These books are UNLINKED. To link one, place it in your hotbar and rightclick. The book will now be permanently bound to where you're standing. You can use this book to return to this spot. However, the book won't work while you're in the same dimension, but it will work to bring you back from another Dimension or Age. You will want to bring multiple LINKED linking boos with you when you walk the ages (Don't leave them unlinked!)
+These books are UNLINKED. To link one, place it in your hotbar and rightclick. The book will now be permanently bound to where you're standing. You can use this book to return to this spot. The book won't work while you're in the same dimension, but it WILL bring you back from another Dimension or Age. You should bring multiple LINKED linking boos with you when you walk the ages (Don't leave them unlinked!)
 
 ###Book Binder
 Once you have some linked linking books, make another linking panel and place it in the Book Binder.  
