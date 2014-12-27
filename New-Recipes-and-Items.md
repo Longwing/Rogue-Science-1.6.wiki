@@ -1,7 +1,6 @@
 There are several new items and recipes you should be aware of. These are designed to make some of the more annoying elements of Minecraft a lot less annoying:
 
 ### Rotten Flesh to Leather
-
 Rotten flesh can now be converted to leather in a furnace. Since both Thaumcraft and Mystcraft rely heavily on books, this makes the creation of new books a heck of a lot easier.  
 ![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/RottenFlesh-to-Leather.jpg)
 
@@ -26,7 +25,7 @@ Tired of randomly burning levels at the enchanting table, only to see another us
 ![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/AdvancedEnchanting.png)
 
 ###Backpacks
-
-http://sunkenlibrary.com/srv/www/wp/wordpress/open/Rogue.Science.1.6.4/Backpack-crafting.jpg
+Backpacks are a convenient way to expand your inventory for long journeys. A basic backpack only costs 8 leather. More complex models are also available.
+[![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/Backpack-crafting.jpg)
 
 ###Knapsacks
