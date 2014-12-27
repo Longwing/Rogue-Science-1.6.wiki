@@ -21,11 +21,14 @@ The normal compass has been replaced with the far more useful Finder's compass. 
 [![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/Compass.png)](https://www.youtube.com/watch?v=GRZM38jpI1k)
 
 ###Better Enchanting
-Tired of randomly burning levels at the enchanting table, only to see another useless "Bane of Anthropods IV"? Well, there's a better enchanting table available, if you've got the resources to make it. This new table lets you set your enchantments to whatever you'd like, as long as you've got the levels to fuel it.  
+Tired of randomly burning levels at the enchanting table, only to see another useless "Bane of Anthropods IV"? Well, there's a better enchanting table available if you've got the resources to make it. This new table lets you set your enchantments to whatever you'd like, as long as you've got the levels to fuel it.  
 ![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/AdvancedEnchanting.png)
 
 ###Backpacks
-Backpacks are a convenient way to expand your inventory for long journeys. A basic backpack only costs 8 leather. More complex models are also available.
-[![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/Backpack-crafting.jpg)
+Backpacks are a convenient way to expand your inventory for long journeys. A basic backpack only costs 8 leather. More complex models are also available. To use a backpack, place it in your hotbar and right-click. This will bring up a separate inventory.  
+![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/Backpack-crafting.jpg)
 
 ###Knapsacks
+Knapsacks are provided by the Tinker's Construct mod. They provide a permanent extra inventory. Unlike Backpacks, which use common ingredients, Knapsacks require Tinker's Construct materials, created using a smelter and molds.  
+Specifically, the recipe calls for two Tough Iron Rods. For reference, see the Tinker's Construct section.
+![](http://sunkenlibrary.com/open/Rogue.Science.1.6.4/Knapsack.png)
