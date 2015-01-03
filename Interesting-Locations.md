@@ -1,4 +1,4 @@
-All locations are approximate.
+All locations are (x, y, z) approximate.
 # Geological
 ## Volcano (Oh, man, the minerals)
 # Arboreal
