@@ -1,11 +1,11 @@
 ## Major Mods
 Major mods make significant changes to minecraft by adding new mechanics or changing world generation
 
-* **AtomicStryker's Battletowers** - This adds the huge towers that dot the landscape. Climbing to the top will reveal the tower boss. Beating him will cause the tower to collapse.
-* **Bibliocraft** - This mod adds several new pieces of furniture, notably a much better bookshelf. While largely decorative, several recepies can be used to copy enchanted books (for an XP cost). 
-* **Biomes O Plenty** - Adds a ton of new biomes. About half are enabled.
+* **[Atomic Stryker's Battletowers](http://atomicstryker.net/battletowers.php)** - This adds the huge towers that dot the landscape. Climbing to the top will reveal the tower boss. Beating him will cause the tower to collapse.
+* **[Bibliocraft](http://www.bibliocraftmod.com/?page_id=55)** - This mod adds several new pieces of furniture, notably a much better bookshelf. While largely decorative, several recepies can be used to copy enchanted books (for an XP cost). 
+* **[Biomes O Plenty](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1286162-biomes-o-plenty-over-75-new-biomes-plants-and-more)** - Adds a ton of new biomes. About half are enabled.
 * **Chocolate Quest** (AKA Better Dungeons) - Generates tons of additional Dungeons (you can blame this for the pirates)
-* **Dimensional Doors** - Adds pocket dimensions and Dimensional Dungeons, along with related items, such as the doors themselves.
+* **[Dimensional Doors] (http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287583-dimensional-doors-v2-2-4)** - Adds pocket dimensions and Dimensional Dungeons, along with related items, such as the doors themselves.
 * **Dr. Zhark's Mo'Creatures** - Adds a TON of new animals, insects, and about half of the new monsters.
 * **Enchanting Plus** - Adds an enhanced enchanting table (crafted from a normal enchanting table), which lets you dial enchantments instead of getting them randomly.
 * **Extra Biomes XL** - Adds even more custom biomes, about half of these are enabled, overly similar ones from BOP and EBXL are disabled.
