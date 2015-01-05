@@ -1,6 +1,8 @@
 All locations are (x, y, z) approximate.
 # Constructions
 ## Player Bases
+## NPC Villages
+1250, 75, 240
 ## Unconquered Towers of Battle
 # Geological
 ## Volcano (Oh, man, the minerals)
