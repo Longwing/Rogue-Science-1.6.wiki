@@ -6,6 +6,8 @@ All locations are (x, y, z) approximate.
 ## Unconquered Towers of Battle
 # Geological
 ## Volcano (Oh, man, the minerals)
+### Obsidian Obelisk
+-810 80 990
 # Arboreal
 ## Greatwood
 ## Silverwood
