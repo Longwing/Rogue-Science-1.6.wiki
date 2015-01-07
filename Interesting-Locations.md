@@ -4,6 +4,7 @@ All locations are (x, y, z) approximate.
 ## NPC Villages
 1250, 75, 240
 ## Unconquered Towers of Battle
+-460 80 1030
 # Geological
 ## Volcano (Oh, man, the minerals)
 ### Obsidian Obelisk
